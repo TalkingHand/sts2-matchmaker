@@ -2,7 +2,7 @@
   "title": "Match Maker",
   "description": "A mod that improves multiplayer convenience and adds automatic matchmaking.\nMatch multiplayer lobbies based on community name / language / ascension / player count / installed mods, or use quick rehosting and kick/ban features.\n\nDoesn't affect gameplay, so you can freely play with people who don't have it installed.\n\nhttps://github.com/TalkingHand/sts2-matchmaker",
   "visibility": "public",
-  "changeNote": "Fixed match settings, ban list and recent communities resetting after a restart. They could not be saved when the game's mod_configs folder did not exist yet (common if you don't use other mods that create it).",
+  "changeNote": "Matching now also finds public rooms opened with the Spire Lounge mod, so there are more rooms to match into. They are searched only when no Match Maker room fits and the community name is left empty, and your usual conditions (mods, run type, ascension, players, language, ban list) still apply. Public rooms from the Online Lobby mod can be matched too.",
   "tags": [],
   "dependencies": [],
   "contentDescriptors": []
