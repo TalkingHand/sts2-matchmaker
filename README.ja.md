@@ -4,7 +4,7 @@
 
 Slay the Spire 2 のマルチプレイに**マッチング(自動検索/ホスト)、再募集、キック/BAN**機能を追加するMODです。
 
-> このMODはゲームプレイに影響を与えないMODとして登録されているため(`mod_manifest.json` の `affects_gameplay: false`)、**このMODを入れていない相手ともマルチプレイに支障なく遊べます。** 招待リンクから直接参加するなど、既存の方法はMODの有無に関係なくそのまま動作します。ただし「マッチング(自動検索)」機能自体は、お互いにこのMODを入れている場合のみ使えます。
+> このMODはゲームプレイに影響を与えないMODとして登録されているため(`mod_manifest.json` の `affects_gameplay: false`)、**このMODを入れていない相手ともマルチプレイに支障なく遊べます。** 招待リンクから直接参加するなど、既存の方法はMODの有無に関係なくそのまま動作します。ただし「マッチング(自動検索)」で見つかるのは、このMOD、[Spire Lounge](https://steamcommunity.com/sharedfiles/filedetails/?id=3856956697)、[Online Lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=3855995121) のいずれかで公開された部屋です。(Spire Loungeの部屋はコミュニティ名を空欄にした場合のみ検索され、Spire Lounge側の一覧にこのMODの部屋は表示されません。)
 
 ## 使い方
 

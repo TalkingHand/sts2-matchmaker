@@ -4,7 +4,7 @@
 
 A mod that adds **matchmaking (auto-search/host), rehosting, and kick/ban** to Slay the Spire 2 multiplayer.
 
-> This mod is registered as not affecting gameplay (`affects_gameplay: false` in `mod_manifest.json`), so **playing multiplayer with someone who doesn't have it installed works completely fine.** Joining directly via an invite link and other existing methods work exactly the same regardless of whether the mod is installed. The "Match" (auto-search) feature itself, however, only works between people who both have this mod installed.
+> This mod is registered as not affecting gameplay (`affects_gameplay: false` in `mod_manifest.json`), so **playing multiplayer with someone who doesn't have it installed works completely fine.** Joining directly via an invite link and other existing methods work exactly the same regardless of whether the mod is installed. The "Match" (auto-search) feature itself, however, finds rooms opened to the public with this mod, [Spire Lounge](https://steamcommunity.com/sharedfiles/filedetails/?id=3856956697) or [Online Lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=3855995121). (Spire Lounge rooms are only searched when the community name is left empty, and rooms from this mod do not show up in Spire Lounge's own list.)
 
 ## Usage
 

@@ -65,6 +65,11 @@ public readonly struct AscensionSearchFilter
         preferredAscension == MatchTags.AscensionAny || gameMode == MatchMode.Dread
             ? new AscensionSearchFilter(null, MatchTags.LocalMaxAscension(gameMode))
             : new AscensionSearchFilter(preferredAscension, null);
+
+    /// <summary>The same check as the Steam-side filter in MatchSearchService.SearchAsync, for lobbies whose level
+    /// has to be compared on our side (see SpireLoungeSearchService).</summary>
+    public bool Allows(int ascension) =>
+        (!Exact.HasValue || ascension == Exact.Value) && (!SustainableCap.HasValue || ascension <= SustainableCap.Value);
 }
 
 /// <summary>
@@ -227,6 +232,9 @@ public static class MatchSearchService
     /// Several run types: Steam's lobby filter only does equality on one value per key, so each tier queries every
     /// picked mode in turn (with that mode's own ascension filter - see AscensionSearchFilter.For) before widening,
     /// keeping "nearest first" across all of them rather than exhausting one mode worldwide before trying the next.
+    ///
+    /// When a tier has no room of ours, rooms opened with the Spire Lounge mod are checked at that same distance
+    /// before widening (see SpireLoungeSearchService) - fresh public searches only.
     /// </summary>
     public static async Task<List<MatchLobbyInfo>> SearchWithProgressiveRegionAsync(
         string? communityFilter,
@@ -246,6 +254,11 @@ public static class MatchSearchService
                 results.AddRange(await SearchAsync(
                     communityFilter, requireModMatch, maxPlayers, kind, language, RegionTiersNearToFar[i], gameMode,
                     AscensionSearchFilter.For(preferredAscensionFor(gameMode), gameMode), cancelToken: cancelToken));
+            }
+            if (results.Count == 0 && kind == MatchTags.KindFresh && string.IsNullOrEmpty(MatchTags.NormalizeTag(communityFilter)))
+            {
+                results.AddRange(await SpireLoungeSearchService.SearchAsync(
+                    maxPlayers, language, RegionTiersNearToFar[i], gameModes, preferredAscensionFor, cancelToken));
             }
             bool isLastTier = i == RegionTiersNearToFar.Length - 1;
             if (results.Count > 0 || isLastTier)

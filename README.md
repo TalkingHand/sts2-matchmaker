@@ -4,7 +4,7 @@
 
 Slay the Spire 2 멀티플레이에 **매칭(자동 검색/호스트), 재모집, 킥/밴** 기능을 추가하는 모드입니다.
 
-> 게임플레이에 영향을 주지 않는 모드로 등록되어 있어(`mod_manifest.json`의 `affects_gameplay: false`), **이 모드를 설치 안 한 사람과 멀티플레이해도 아무 지장 없습니다.** 초대 링크로 직접 참가하는 등 기존 방식은 모드 유무와 상관없이 그대로 동작합니다. 다만 "매칭(자동 검색)" 기능 자체는 서로 이 모드를 설치했을 때만 서로를 찾을 수 있어요.
+> 게임플레이에 영향을 주지 않는 모드로 등록되어 있어(`mod_manifest.json`의 `affects_gameplay: false`), **이 모드를 설치 안 한 사람과 멀티플레이해도 아무 지장 없습니다.** 초대 링크로 직접 참가하는 등 기존 방식은 모드 유무와 상관없이 그대로 동작합니다. 다만 "매칭(자동 검색)"으로 찾을 수 있는 방은 이 모드나 [Spire Lounge](https://steamcommunity.com/sharedfiles/filedetails/?id=3856956697), [Online Lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=3855995121) 모드로 공개한 방입니다. (Spire Lounge 방은 커뮤니티명을 비워뒀을 때만 찾고, 반대로 Spire Lounge 목록에는 이 모드의 방이 뜨지 않습니다.)
 
 ## 사용법
 

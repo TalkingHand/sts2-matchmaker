@@ -4,7 +4,7 @@
 
 一个为《Slay the Spire 2》多人模式添加**匹配(自动搜索/建房)、重新招募、踢出/封禁**功能的Mod。
 
-> 本Mod被登记为不影响游戏玩法的Mod(`mod_manifest.json` 中的 `affects_gameplay: false`),所以**和没有安装这个Mod的人一起玩多人游戏完全没问题。**通过邀请链接直接加入等原有方式,不论是否安装本Mod都照常运作。不过"匹配(自动搜索)"这项功能本身,只有双方都安装了本Mod才能互相找到对方。
+> 本Mod被登记为不影响游戏玩法的Mod(`mod_manifest.json` 中的 `affects_gameplay: false`),所以**和没有安装这个Mod的人一起玩多人游戏完全没问题。**通过邀请链接直接加入等原有方式,不论是否安装本Mod都照常运作。不过"匹配(自动搜索)"能找到的,是用本Mod、[Spire Lounge](https://steamcommunity.com/sharedfiles/filedetails/?id=3856956697) 或 [Online Lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=3855995121) 公开的房间。(只有社区名留空时才会搜索Spire Lounge的房间;本Mod的房间不会显示在Spire Lounge自己的列表中。)
 
 ## 使用方法
 

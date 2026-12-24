@@ -53,4 +53,18 @@ public static class GameVersionCompat
         object versionInfo = PeerVersionInfoType.GetMethod("LocalDefault", BindingFlags.Public | BindingFlags.Static)!.Invoke(null, null)!;
         return (string)PeerVersionInfoType.GetField("version")!.GetValue(versionInfo)!;
     }
+
+    /// <summary>
+    /// Hash of every model ID in this client's database (PeerVersionInfo.idDatabaseHash) - the other thing besides
+    /// version and gameplay mods that the game's join handshake compares. Null on branches without PeerVersionInfo.
+    /// </summary>
+    public static uint? GetIdDatabaseHash()
+    {
+        if (PeerVersionInfoType == null)
+        {
+            return null;
+        }
+        object versionInfo = PeerVersionInfoType.GetMethod("LocalDefault", BindingFlags.Public | BindingFlags.Static)!.Invoke(null, null)!;
+        return PeerVersionInfoType.GetField("idDatabaseHash")?.GetValue(versionInfo) as uint?;
+    }
 }
